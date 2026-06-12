@@ -1,0 +1,14 @@
+.vscode
+.venv
+.env
+.env.*
+.DS_Store
+Thumbs.db
+tmp/
+temp/
+build/
+dist/
+node_modules/
+__pycache__/
+*.pyc
+*.log
